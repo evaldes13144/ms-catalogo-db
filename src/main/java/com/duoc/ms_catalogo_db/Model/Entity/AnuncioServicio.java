@@ -17,7 +17,7 @@ public class AnuncioServicio {
     private Long id;
 
     @Column(name = "chica_id", nullable = false)
-    private Long chicaId; // ID del usuario tipo 'CHICA' manejado por tu compañero
+    private Long chicaId;
 
     @Column(nullable = false, length = 150)
     private String tituloAnuncio;
@@ -32,5 +32,5 @@ public class AnuncioServicio {
     private String ubicacionCiudad;
 
     @Column(nullable = false, length = 30)
-    private String estado; // "DISPONIBLE", "PAUSADO"
+    private String estado; // disponible/pausado
 }
